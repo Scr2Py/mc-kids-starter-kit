@@ -83,6 +83,7 @@
             width: 100%;
             border-collapse: collapse;
             font-size: 0.92rem;
+            margin-bottom: 30px;
         }
         .curriculum-table th {
             background-color: #2e7d32;
@@ -102,6 +103,52 @@
             white-space: nowrap;
             font-weight: bold;
         }
+
+        /* Added section styles */
+        .section {
+            margin-top: 30px;
+            padding-top: 10px;
+        }
+        .project-band {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            background-color: #f4f7f2;
+            border: 1px solid #d5e2ce;
+            border-radius: 8px;
+            padding: 20px;
+        }
+        .project-band > div:first-child {
+            flex: 0 0 38%;
+        }
+        .project-band img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            display: block;
+            object-fit: cover;
+        }
+        .project-band > div:last-child {
+            flex: 1;
+        }
+        .project-band h2 {
+            text-align: left;
+            margin-top: 0;
+            font-size: 1.15rem;
+        }
+        .clean-list {
+            padding-left: 1.2em;
+            margin: 12px 0;
+        }
+        .clean-list li {
+            margin-bottom: 6px;
+        }
+        .form-note {
+            font-size: 0.85rem;
+            color: #555;
+            margin-bottom: 0;
+        }
+
         @media (max-width: 600px) {
             .container {
                 padding: 18px;
@@ -116,6 +163,12 @@
             }
             .outline-table td {
                 padding-top: 2px;
+            }
+            .project-band {
+                flex-direction: column;
+            }
+            .project-band > div:first-child {
+                width: 100%;
             }
         }
     </style>
@@ -214,6 +267,28 @@
             </tr>
         </tbody>
     </table>
+
+    <section class="section">
+        <div class="project-band image-left">
+            <div>
+                <img src="images/scratch_student01.png"
+                     alt="Scratchでプログラミングを学ぶ生徒">
+            </div>
+          
+            <div>
+                <h2>作品制作・修了評価XXXXXXXXXXXXXXXXXXXXX</h2>
+                <ul class="clean-list">
+                    <li>学んだブロックを使って、自分の作品を作る。</li>
+                    <li>作品を簡単な英語で紹介する。</li>
+                    <li>講師が理解度や作品の完成度を確認する。</li>
+                    <li>ジュニア・プログラミング検定に挑戦する。</li>
+                </ul>
+                <p class="form-note">
+                    ※受験級・受験方式・実施時期は、習熟度や実施条件を確認して決定します。
+                </p>
+            </div>
+        </div>
+    </section>
 </div>
 
 </body>
